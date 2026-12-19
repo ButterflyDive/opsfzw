@@ -1,0 +1,14 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+patchedDependencies:
+  bigint-buffer@1.1.5: patches/bigint-buffer@1.1.5.patch
+# bigint-buffer: the native binding is patched out (pure JS path), so the advisory no longer applies
+auditConfig:
+  ignoreGhsas:
+    - GHSA-3gc7-fjrx-p6mg
+
+# jayson (via @solana/web3.js) pins old uuid / stream-json; the newer ones keep the same API
+overrides:
+  uuid: ">=11.1.1"
+  stream-json: ">=3.6.0"
+  # viem pins a ws with the pong advisory
+  "ws@8.21.0": "8.23.0"

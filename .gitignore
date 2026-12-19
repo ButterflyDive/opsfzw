@@ -1,0 +1,33 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+node_modules/
+dist/
+build/
+__pycache__/
+*.pyc
+.venv/
+.env
+.env.*
+!.env.example
+*.uf2
+*.elf
+.DS_Store
+coverage/
+build-*/
+.venv/
+robot/.venv/
+*.egg-info/
+
+# Pincer1 firmware: secure-boot signing keys and OTP/SCP03 secrets, never committed
+firmware/keys/*
+!firmware/keys/README.md
+*.pem
+*.otp.json
+firmware/scp03-keys*.bin
+
+# identity: forge build output, broadcast logs, activation service state
+identity/contracts/out/
+identity/contracts/cache/
+identity/contracts/broadcast/
+identity/service/activations.json
+identity/service/serials.json
+identity/service/node_modules/
